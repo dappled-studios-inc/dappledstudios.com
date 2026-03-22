@@ -368,6 +368,12 @@ body {
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
 
+.btn-store-disabled {
+  opacity: 0.45;
+  cursor: default;
+  pointer-events: none;
+}
+
 .btn-store-icon {
   width: 22px;
   height: 22px;
